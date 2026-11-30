@@ -1,0 +1,79 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>Happy Birthday 💖</title><link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Poppins:wght@400;500&display=swap" rel="stylesheet"><style>
+:root{--p1:#ffe3ec;--p2:#ffc2d6;--p3:#ff9fbd;--ink:#7a1f3d;--red:#d94452;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box;margin:0;-webkit-tap-highlight-color:transparent}
+html,body{height:100%;overflow:hidden;font-family:Poppins,system-ui,sans-serif;color:var(--ink);background:linear-gradient(160deg,var(--p1),var(--p2) 55%,var(--p3));background-attachment:fixed}
+.page{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:20px;text-align:center;}
+.page.on{opacity:1;pointer-events:auto;transform:none}
+.page{animation:in .9s both}@keyframes in{from{opacity:0;transform:scale(.96)}}
+h1{font-family:'Dancing Script',cursive;font-size:2.4rem;line-height:1.15}
+.hint{margin-top:14px;font-size:.95rem;opacity:.75;animation:fade 2s infinite}
+@keyframes fade{50%{opacity:.25}}
+#env{position:relative;width:min(86vw,380px);cursor:pointer}
+#env img{width:100%;display:block;filter:drop-shadow(0 12px 14px rgba(122,31,61,.25))}
+#env svg{position:absolute;left:36.5%;top:27%;width:26%;animation:beat 1.1s infinite;transform-origin:50% 55%}
+@keyframes beat{0%,50%,100%{transform:scale(1)}12%{transform:scale(1.22)}28%{transform:scale(1.05)}38%{transform:scale(1.16)}}
+#cake{width:170px;margin:6px 0}
+.fl{animation:fl .25s infinite alternate;transform-origin:50% 100%}
+@keyframes fl{to{transform:scale(1.15,.85) rotate(4deg)}}
+#quote{min-height:78px;margin:12px 0 18px;font-size:1.02rem;line-height:1.6;max-width:320px;transition:opacity .6s}
+.btn{border:0;border-radius:40px;padding:13px 32px;font:500 1.05rem Poppins,sans-serif;color:#fff;background:linear-gradient(135deg,#ff6f96,var(--red));box-shadow:0 8px 20px rgba(217,68,82,.4);cursor:pointer}
+.btn:active{transform:scale(.96)}
+.rise{position:fixed;bottom:-30px;pointer-events:none;animation:up linear forwards;z-index:5}
+@keyframes up{to{transform:translateY(-110vh) rotate(40deg);opacity:0}}
+#track{display:flex;gap:0;width:100%;overflow-x:auto;scroll-snap-type:x mandatory;padding:20px 0;scrollbar-width:none;perspective:900px}
+#track::-webkit-scrollbar{display:none}
+.card{flex:0 0 62vw;max-width:290px;height:min(58vh,430px);margin:0 4vw;border-radius:26px;scroll-snap-align:center;display:flex;align-items:flex-end;justify-content:center;padding:16px;color:#fff;font-weight:500;background-size:cover;background-position:center;box-shadow:0 14px 28px rgba(122,31,61,.3);transition:transform .25s,opacity .25s}
+.card:first-child{margin-left:19vw}.card:last-child{margin-right:19vw}
+.nav{display:flex;align-items:center;gap:22px;margin-top:6px}
+.nav button{width:50px;height:50px;border-radius:50%;border:1.5px solid var(--ink);background:rgba(255,255,255,.5);color:var(--ink);font-size:1.3rem}
+#cap{min-width:120px;font-family:'Dancing Script',cursive;font-size:1.6rem}
+#mus{position:fixed;top:calc(12px + env(safe-area-inset-top,0px));right:14px;z-index:9;width:42px;height:42px;border-radius:50%;border:0;background:rgba(255,255,255,.65);font-size:1.1rem;display:none}
+
+#bg{position:fixed;inset:0;z-index:0;overflow:hidden;pointer-events:none;display:grid;grid-template-columns:repeat(auto-fill,66px);grid-auto-rows:66px;justify-content:center;opacity:.4}
+#bg span{font-size:34px;display:flex;align-items:center;justify-content:center;animation:bob 4s ease-in-out infinite alternate}
+@keyframes bob{to{transform:translateY(-8px) rotate(8deg)}}
+#wp{z-index:1;justify-content:flex-start;overflow-y:auto;-webkit-overflow-scrolling:touch;padding:26px 16px 70px}
+#wp h1{font-size:2rem;margin-bottom:16px}
+#pic{width:210px;height:270px;border-radius:120px 120px 24px 24px;flex:none;border:5px solid #fff;box-shadow:0 12px 26px rgba(122,31,61,.3);background:linear-gradient(160deg,#ffb3cc,#ff7fa6) center/cover;display:flex;align-items:center;justify-content:center;color:#fff;font-weight:500}
+.box{background:rgba(255,255,255,.8);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);border-radius:24px;padding:22px 20px;margin:16px auto 0;width:100%;max-width:340px;text-align:left;box-shadow:0 10px 24px rgba(122,31,61,.18)}
+.msg{line-height:1.75;font-size:.98rem;margin:0 0 16px;opacity:0;transform:translateY(20px);transition:opacity .8s,transform .8s}
+.msg:last-child{margin-bottom:0}
+.msg.show{opacity:1;transform:none}
+#wp .btn{margin-top:30px;flex:none}
+</style></head><body>
+<button id="mus" aria-label="music">🎵</button><audio id="bgm" loop></audio>
+<div id="bg"></div>
+<section class="page on" id="wp">
+  <h1>Iniya Pirandhanaal Vaazhthukkal,<br>wonderful mom! ❤️🥹</h1>
+  <div id="pic">Photo</div>
+  <p class="hint">Scroll pannunga ⬇️</p>
+  <div class="box">
+  <div class="msg">Sila uravugalukku peyar thevai illa, dhinamum pesanum-ngra avasiyamum illa... Aana namma life-la avanga irukkaanga-ngra oru unarve podhum.</div>
+  <div class="msg">Evlo dhoorathula irundhaalum, ethana naal pesama irundhaalum, oru chinna message-la kooda pazhaya paasathayum friendship-ahvum thirumba unara mudiyum. Appadippatta friendship romba rare di.</div>
+  <div class="msg">Un kooda share pannikkitta chinna chinna sandhoshangal, mudivillaadha pechugal, sandaigal, sirippugal nu ellame enakku azhagana memories. Life-la ethana changes vandhaalum namma friendship mattum ippadiye azhaga irukkanum.</div>
+  <div class="msg">Nee ninaikkira ella kanavugalum nijamaaganum. Un life-la eppavum sandhosham, nimmadhi, anbu nirainjirukkanum. Endha situation-layum un face-la irukkura indha azhagana smile maraiyave koodadhu.</div>
+  <div class="msg">En life-la oru thani idathai pidichirukka di. Andha idam eppavum unakkana idam dhaan! ❤️🫂</div>
+  <div class="msg">Once again, Happiest Birthday di! Eppavum happy-ah iru, un smile-ah mattum endha naalum lose pannidadha! 💗</div>
+  </div>
+  <button class="btn" id="memBtn">Memories 📸</button>
+</section><script>
+const NAME="My Friend";      // her name
+const MUSIC="";            // e.g. "music.mp3" (put the file in the same folder)
+const $=id=>document.getElementById(id);
+const bgm=$('bgm'),mus=$('mus');
+function hearts(n){for(let i=0;i<n;i++){const s=document.createElement('span');s.className='rise';s.textContent=['💖','💗','🎈','✨','🌸'][i%5];s.style.left=Math.random()*95+'vw';s.style.fontSize=14+Math.random()*22+'px';s.style.animationDuration=3+Math.random()*3+'s';document.body.appendChild(s);setTimeout(()=>s.remove(),6500)}}
+if(MUSIC){bgm.src=MUSIC;mus.style.display='block';
+ try{bgm.currentTime=+sessionStorage.t||0;if(sessionStorage.on==='1')bgm.play().catch(()=>{})}catch(e){}
+ mus.onclick=()=>{bgm.paused?bgm.play():bgm.pause()};
+ bgm.onplay=()=>{try{sessionStorage.on='1'}catch(e){}};bgm.onpause=()=>{try{sessionStorage.on='0'}catch(e){}};
+ setInterval(()=>{try{sessionStorage.t=bgm.currentTime}catch(e){}},500)}
+function go(u){setTimeout(()=>location.href=u,600)}
+const WISH_IMG="";   // her photo link (portrait works best)
+if(WISH_IMG){const p=$('pic');p.style.backgroundImage=`url(${WISH_IMG})`;p.textContent=''}
+const bg=$('bg'),ce=['🎂','🍰','🧁'];
+for(let i=0;i<220;i++){const e=document.createElement('span');e.textContent=ce[i%3];e.style.animationDelay=(i%7)*.4+'s';bg.appendChild(e)}
+const ms=document.querySelectorAll('.msg');
+if('IntersectionObserver' in window){const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('show');io.unobserve(x.target)}}),{root:$('wp'),threshold:.25});ms.forEach(m=>io.observe(m))}else ms.forEach(m=>m.classList.add('show'));
+hearts(20);
+$('memBtn').onclick=()=>{hearts(16);go('memories.html')};
+</script></body></html>
