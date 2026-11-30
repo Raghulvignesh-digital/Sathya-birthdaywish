@@ -68,7 +68,7 @@ if(MUSIC){bgm.src=MUSIC;mus.style.display='block';
  bgm.onplay=()=>{try{sessionStorage.on='1'}catch(e){}};bgm.onpause=()=>{try{sessionStorage.on='0'}catch(e){}};
  setInterval(()=>{try{sessionStorage.t=bgm.currentTime}catch(e){}},500)}
 function go(u){setTimeout(()=>location.href=u,600)}
-const WISH_IMG="";   // her photo link (portrait works best)
+const WISH_IMG="https://i.ibb.co/274zKcSL/Untitled-Design.png";
 if(WISH_IMG){const p=$('pic');p.style.backgroundImage=`url(${WISH_IMG})`;p.textContent=''}
 const bg=$('bg'),ce=['🎂','🍰','🧁'];
 for(let i=0;i<220;i++){const e=document.createElement('span');e.textContent=ce[i%3];e.style.animationDelay=(i%7)*.4+'s';bg.appendChild(e)}
